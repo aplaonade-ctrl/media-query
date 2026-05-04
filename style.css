@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #eaf6f6;
+}
+
+/* HEADER & FOOTER */
+header {
+  text-align: center;
+  background: #0077b6;
+  color: white;
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  background: #023e8a;
+  color: white;
+  padding: 10px;
+}
+
+/* GRID (Laptop/Desktop) */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD DESIGN */
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* IMAGE (FIXED - no more cut) */
+.card img {
+  width: 100%;
+  height: auto;        /* show full image */
+  max-height: 300px;   /* bigger image */
+  object-fit: contain; /* prevent cropping */
+}
+
+/* TEXT */
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card img {
+    max-height: 250px;
+  }
+}
+
+/* CELLPHONE */
+@media (max-width: 480px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    max-height: 200px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+}
